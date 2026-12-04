@@ -2,3 +2,4 @@ pytest==8.4.2
 ruff==0.17.4
 pytest-cov
 pre-commit
+pyright==1.1.414
